@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:cadetblue;
+}
+.container{
+    max-width: 1240px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.cards{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    /* justify-content: space-between; */
+    gap: 10px;
+    margin: 40px 0;
+}
+
+.card{
+    width: 300px;
+    background-color: rgb(22, 84, 63);
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    img{
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+}
